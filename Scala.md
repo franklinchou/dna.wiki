@@ -19,3 +19,7 @@ for {
 ```
 
 Sometimes the value must be lifted in order to transform to Option.
+
+## Options don't match
+
+http://blog.originate.com/blog/2014/06/15/idiomatic-scala-your-options-do-not-match/
